@@ -136,6 +136,14 @@ namespace Demo
             }
             #endregion
 
+            
+            #region Question 16
+            foreach (string book in books)
+            {
+                if (book == "Refactoring") break;
+                Console.WriteLine(book);
+            }
+            #endregion
 
 
 
