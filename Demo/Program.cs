@@ -33,6 +33,12 @@ namespace Demo
             #endregion
 
 
+            #region Question 5
+            string _title = "Clean Code";
+            int pages = 464;
+            Console.WriteLine("Book: " + _title + ", " + "Pages: " + pages);
+            #endregion
+
 
         }
     }
