@@ -27,6 +27,11 @@ namespace Demo
             Console.WriteLine(bookList);
             #endregion
 
+            #region Question 4
+            bookList.Replace("Book List", "Library");
+            Console.WriteLine(bookList);
+            #endregion
+
 
 
         }
