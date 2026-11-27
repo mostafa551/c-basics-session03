@@ -65,6 +65,15 @@ namespace Demo
             #endregion
 
 
+            #region Question 9
+            int bookPages2 = 464;
+            bool isAvailable = true;
+            if (bookPages2 > 300 && isAvailable)
+            {
+                Console.WriteLine("You can borrow this book");
+            }
+            #endregion
+
 
         }
     }
