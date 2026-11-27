@@ -129,6 +129,17 @@ namespace Demo
             } while (x > 0);
             #endregion
 
+            #region Question 15
+            foreach (string book in books)
+            {
+                Console.WriteLine(book);
+            }
+            #endregion
+
+
+
+
+
 
 
 
