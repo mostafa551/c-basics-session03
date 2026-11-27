@@ -52,6 +52,20 @@ namespace Demo
 
 
 
+            #region Question 8
+            int bookPages = 464;
+            if (bookPages > 300)
+            {
+                Console.WriteLine("Long Book");
+            }
+            else
+            {
+                Console.WriteLine("Long Book");
+            }
+            #endregion
+
+
+
         }
     }
 }
