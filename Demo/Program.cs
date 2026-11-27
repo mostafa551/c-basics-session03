@@ -119,6 +119,16 @@ namespace Demo
             }
             #endregion
 
+            #region Question 14
+            string testTitle = "Checking book...";
+            int x = 3;
+            do
+            {
+                Console.WriteLine(testTitle);
+                x--;
+            } while (x > 0);
+            #endregion
+
 
 
 
