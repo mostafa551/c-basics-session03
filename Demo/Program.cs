@@ -11,7 +11,14 @@ namespace Demo
             string newTitle = title.ToUpper();
             Console.WriteLine(title);
             Console.WriteLine(newTitle);
-            #endregion  
+            #endregion
+
+            #region Question 2
+            string title1 = "title test";
+            string title2 = "title test";
+            Console.WriteLine(ReferenceEquals(title1, title2)); // True
+            #endregion
+
 
         }
     }
