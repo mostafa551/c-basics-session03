@@ -20,6 +20,15 @@ namespace Demo
             #endregion
 
 
+            #region Question 3
+            StringBuilder bookList = new StringBuilder();
+            bookList.Append("Book List");
+            bookList.Append(" - updated");
+            Console.WriteLine(bookList);
+            #endregion
+
+
+
         }
     }
 }
