@@ -6,7 +6,12 @@ namespace Demo
     {
         static void Main(string[] args)
         {
-
+            #region Question 1
+            string title = "clean code";
+            string newTitle = title.ToUpper();
+            Console.WriteLine(title);
+            Console.WriteLine(newTitle);
+            #endregion  
 
         }
     }
