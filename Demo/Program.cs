@@ -110,6 +110,16 @@ namespace Demo
             }
             #endregion
 
+            #region Question 13
+            int j = 0;
+            while (j < books.Length)
+            {
+                Console.WriteLine($"{j + 1}- {books[j]}");
+                j++;
+            }
+            #endregion
+
+
 
 
 
