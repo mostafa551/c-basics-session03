@@ -136,7 +136,7 @@ namespace Demo
             }
             #endregion
 
-            
+
             #region Question 16
             foreach (string book in books)
             {
@@ -155,11 +155,18 @@ namespace Demo
             #endregion
 
 
+            #region Question 18
+            PrintFirstBook(books);
+            #endregion
 
 
-
-
-
+            #region Question 18
+            static void PrintFirstBook(string[] books)
+            {
+                if (books.Length == 0) return;
+                Console.WriteLine(books[0]); // first book
+            }
+            #endregion
 
         }
     }
