@@ -75,6 +75,25 @@ namespace Demo
             #endregion
 
 
+            #region Question 10
+            string _title2 = "Refactoring";
+            switch (_title2)
+            {
+                case "Clean Code":
+                    Console.WriteLine("Great choice!");
+                    break;
+                case "Refactoring":
+                    Console.WriteLine("Nice pick!");
+                    break;
+                default:
+                    Console.WriteLine("Never heard of it");
+                    break;
+            }
+
+            #endregion
+
+
+
         }
     }
 }
