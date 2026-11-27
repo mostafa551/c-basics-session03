@@ -93,6 +93,14 @@ namespace Demo
             #endregion
 
 
+            #region Question 11
+            int _pages = 464;
+            string sizeLabel = _pages > 300 ? "Long Book" : "Short Book";
+            Console.WriteLine(sizeLabel);
+            #endregion
+
+
+
 
         }
     }
