@@ -40,6 +40,12 @@ namespace Demo
             #endregion
 
 
+            #region Question 6
+            string result = $"Book: {_title}, Pages: {pages}";
+            Console.WriteLine(result);
+            #endregion
+
+
         }
     }
 }
