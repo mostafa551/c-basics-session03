@@ -45,6 +45,12 @@ namespace Demo
             Console.WriteLine(result);
             #endregion
 
+            #region Question 7
+            string resultTwo = string.Format("Book: {0}, Pages: {1}", _title, pages);
+            Console.WriteLine(resultTwo);
+            #endregion
+
+
 
         }
     }
